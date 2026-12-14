@@ -1,0 +1,229 @@
+*{
+	font-family:arial, sans-serif;
+	
+}
+
+body {
+    background-color:white ;
+}
+
+
+header{
+    display:flex;
+	justify-content:space-between;
+	align-items:center;
+    flex-direction: row;
+    background-color: rgb(255, 255, 255);
+    margin-bottom: 60px;
+    position: relative;
+	
+}
+
+.escolherLingua{
+    margin: 15px;
+    gap: 30px;
+    
+
+}
+
+
+
+
+    
+
+#logo{
+  display: flex;
+  align-items: center;
+   gap: 10px;
+  
+}
+#imglogo{
+    width: 70px;
+    height: 70px;
+}
+
+
+.logotipo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+       
+}
+
+
+
+#slogan{
+    margin-top: -23px;
+  
+    }
+
+
+    #smart{
+        color: #34C759;
+    }
+span{
+    color: #6155F5;
+}
+
+.menuh{
+    display: flex;
+    
+}
+.menu{
+    display: flex;
+    text-align: right;
+    align-items: center;
+    gap: 20px;
+    font-size: 21px;
+    
+}
+
+.hov:hover{
+
+	padding:10px;
+	border-radius:10px;
+	background-color:whitesmoke;
+	font-weight:bold;
+}
+
+.menuh:hover{
+    color:#34C759;
+   box-shadow: 10px 10px 3px black;
+}
+
+.menunav{
+    text-decoration: none;
+    color: black;
+    text-decoration: none;
+    color: black;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#menunav{
+    text-decoration: none;
+    color: black;
+    color: #34C759;
+    border-bottom: 3px solid #34C759;
+    font-weight: bold;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a {
+    text-decoration: none;
+}
+.senha{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+#child{
+    background-color: #34c75912;
+    width: 300px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#numeroSenha{
+    color: #0088FF;
+    font-size: 40px;
+    font-weight: bold;
+}
+.cor{
+    color:#0088FF
+}
+#podeAguardar{
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    background-color: #0088ff41;
+    margin-top: 30px;
+    width: 360px;
+    border-radius: 20px;
+    
+}
+main{
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.situacao{
+    border: 1px solid rgba(128, 128, 128, 0.504);
+    border-radius: 40px;
+    padding: 20px;
+    display: block;
+
+
+}
+
+.previsao {
+    border: 1px solid rgba(128, 128, 128, 0.504);
+    border-radius: 40px;
+    padding: 20px;
+}
+
+#propriedadesSituacao{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    justify-content: space-between;
+    
+
+}
+
+#hora {
+    color: rgba(26, 26, 239, 0.764);
+}
+
+#relogio {
+    color: black;
+}
+
+section {
+    margin-top: 65px;
+
+   
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+
+#animacao {
+    color: rgba(0, 0, 0, 0.493);
+}
+
+#paragrafo {
+   color: black;
+   margin: 90px;
+   margin-bottom: 30px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 15px;
+}
+
+#duvidas{
+   display: flex;
+   justify-content: flex-end;
+   margin-right: 20px;
+   position: fixed;
+   bottom: 30px;
+   right: 20px;
+   text-decoration: none;
+   color: gray;
+
+}

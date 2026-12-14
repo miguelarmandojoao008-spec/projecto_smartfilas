@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFilas - Dúvidas e Feedbacks</title>
+    <!-- Caminho relativo corrigido para o CSS -->
+    <link rel="stylesheet" href="../MstariPemba-css/p10_duvidas_e_feedbacks.css">
+</head>
+<body>
+    <header>  <!--cabeçalho (barra de menu)-->
+
+        <div id="logo">  <!--logotipo e slogan-->
+            <img id="imglogo" src="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-img\logo-saude.avif" alt="imgLogo">
+            <div id="logoNome">
+                <h1 id="smarfilas"><span id="smart">Smart</span> <span id="filas">Filas</span></h1>
+                <P id="slogan">Menos espera, Mais informação.</P>
+            </div>
+        </div>
+       
+
+        <div class="menu">   <!--menu container-->
+
+             <!--menu inicio-->
+        <div class="hov" id="inicio">
+                
+
+            <a href="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-html\pagina_inicial.html" id="menunavInicio" target="_self">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 1024 1024">
+	                <path d="M0 0h1024v1024H0z" fill="none" />
+	                <path fill="currentColor" d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2M568 868H456V664h112zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7l23.1 23.1L882 542.3z" />
+                </svg>
+                Inicio
+            </a>
+        </div>
+       
+             <!--menu solicitar senha-->
+            <div class="hov" id="divSolicitacaoDeSenha">
+               
+                <a href="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-html\p2_solicitar-senha.html" id="menunav" target="_self">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 16 16">
+	                    <path d="M0 0h16v16H0z" fill="none" />
+	                    <path fill="currentColor" d="M1.5 4a2.5 2.5 0 0 1 5 0v1h3V4A2.5 2.5 0 1 1 12 6.5h-1v3h1A2.5 2.5 0 1 1 9.5 12v-1h-3v1A2.5 2.5 0 1 1 4 9.5h1v-3H4A2.5 2.5 0 0 1 1.5 4m9.5 7v1a1 1 0 1 0 1-1zM9.5 9.5v-3h-3v3zM12 5a1 1 0 1 0-1-1v1zm-7 6H4a1 1 0 1 0 1 1zm0-7a1 1 0 1 0-1 1h1z" />
+                    </svg>
+
+                    Solicitação de Senha
+                </a>
+            </div>
+
+
+
+
+               <!--escolher idioma-->
+          
+        <select class="escolherLingua" alt="#">
+            <option id="prtugues">Portugues</option>
+            <option id="emakwa">Emakwa</option>
+            <option id="ximakonde">ximakonde</option>
+            <option id="ingles">Ingles</option>
+
+        </select>
+
+        </div>  <!--fecho do menu container-->
+
+
+       
+  
+    </header>
+    
+    <div id="container">
+        <div class="questionario">
+            <h2>Insira a sua dúvida</h2>
+            <div id="perguntas">
+                <p><strong id="faq">Perguntas frequentes</strong></p>
+            
+                <!-- Substituídos os selects vazios por itens interativos (details/summary) ou botões -->
+                <details class="faq-item">
+                    <summary>Como usar a plataforma</summary>
+                    <p class="faq-resposta">Para usar a plataforma, vá até 'Solicitação de Senha', escolha o serviço desejado e aguarde a sua vez de ser atendido.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Sou uma pessoa com deficiência visual</summary>
+                    <p class="faq-resposta">O sistema possui suporte a leitores de tela e contrastes otimizados para auxiliar na navegação.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Sou uma pessoa com deficiência auditiva</summary>
+                    <p class="faq-resposta">As chamadas de senhas possuem alertas visuais destacados nos ecrãs de atendimento.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Meu vizinho não tem telemóvel</summary>
+                    <p class="faq-resposta">Outra pessoa pode solicitar a senha em nome dele através de um dispositivo compatível ou diretamente no balcão de atendimento.</p>
+                </details>
+            </div>
+            
+            <br>
+            
+            <!-- Formulário de Feedback -->
+            <form onsubmit="event.preventDefault(); document.getElementById('dialog').showModal();">
+                <h3>Feedback</h3>
+                <p><strong>Dê-nos a sua opinião de como está sendo a sua experiência e como podemos melhorar.</strong></p>
+                <textarea placeholder="Digite aqui o seu Feedback" required></textarea>
+                <br>
+                
+                <div id="botao">
+                    <button type="submit" id="btn">Enviar</button>
+                </div>
+            </form>
+               
+            <!-- Modal de Sucesso -->
+            <dialog id="dialog">
+                <svg id="certo" xmlns="http://www.w3.org/2000/svg" width="8em" height="8em" viewBox="0 0 24 24" style="color: rgb(6, 162, 6);">
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path fill="currentColor" d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10s10-4.49 10-10S17.51 2 12 2m4.78 7.7l-5.67 5.67a.75.75 0 0 1-1.06 0l-2.83-2.83a.754.754 0 0 1 0-1.06c.29-.29.77-.29 1.06 0l2.3 2.3l5.14-5.14c.29-.29.77-.29 1.06 0s.29.76 0 1.06" />
+                </svg>
+                <p><strong>Enviado com sucesso!</strong></p> 
+                <a href="pagina_inicial.html" target="_self">
+                    <button type="button" id="btn2" onclick="document.getElementById('dialog').close();">Regressar à página inicial</button>
+                </a>
+            </dialog>
+
+        </div>
+    </div>
+
+<script src="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-js\p10_duvidas_e_feedbacks.js"></script>    
+</body>
+</html>

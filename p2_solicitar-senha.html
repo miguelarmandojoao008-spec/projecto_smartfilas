@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pagina 2</title>
+    <link rel="stylesheet" href="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-css\p2-solicitar-senha.css">
+</head>
+<body>
+    <header>  <!--cabeçalho (barra de menu)-->
+
+        <div id="logo">  <!--logotipo e slogan-->
+            <img id="imglogo" src="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-img\logo-saude.avif" alt="imgLogo">
+            <div id="logoNome">
+                <h1 id="smarfilas"><span id="smart">Smart</span> <span id="filas">Filas</span></h1>
+                <P id="slogan">Menos espera, Mais informação.</P>
+            </div>
+        </div>
+       
+
+        <div class="menu">   <!--menu container-->
+
+             <!--menu inicio-->
+        <div class="hov" id="inicio">
+                
+
+            <a href="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-html\pagina_inicial.html" id="menunavInicio" target="_self">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 1024 1024">
+	                <path d="M0 0h1024v1024H0z" fill="none" />
+	                <path fill="currentColor" d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2M568 868H456V664h112zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7l23.1 23.1L882 542.3z" />
+                </svg>
+                Inicio
+            </a>
+        </div>
+       
+             <!--menu solicitar senha-->
+            <div class="hov" id="divSolicitacaoDeSenha">
+               
+                <a href="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-html\p2_solicitar-senha.html" id="menunav" target="_self">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 16 16">
+	                    <path d="M0 0h16v16H0z" fill="none" />
+	                    <path fill="currentColor" d="M1.5 4a2.5 2.5 0 0 1 5 0v1h3V4A2.5 2.5 0 1 1 12 6.5h-1v3h1A2.5 2.5 0 1 1 9.5 12v-1h-3v1A2.5 2.5 0 1 1 4 9.5h1v-3H4A2.5 2.5 0 0 1 1.5 4m9.5 7v1a1 1 0 1 0 1-1zM9.5 9.5v-3h-3v3zM12 5a1 1 0 1 0-1-1v1zm-7 6H4a1 1 0 1 0 1 1zm0-7a1 1 0 1 0-1 1h1z" />
+                    </svg>
+
+                    Solicitação de Senha
+                </a>
+            </div>
+
+
+
+
+               <!--escolher idioma-->
+          
+        <select class="escolherLingua" alt="#">
+            <option id="prtugues">Portugues</option>
+            <option id="emakwa">Emakwa</option>
+            <option id="ximakonde">ximakonde</option>
+            <option id="ingles">Ingles</option>
+
+        </select>
+
+        </div>  <!--fecho do menu container-->
+
+
+       
+  
+    </header>
+
+    <aside class="voltar">
+            <a id="voltar" href="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-html\pagina_inicial.html" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+                                <path d="M0 0h24v24H0z" fill="none" />
+                                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m11 5l-7 7l7 7m-7-7h16" />
+                </svg>
+            </a>
+
+        </aside>
+    
+
+<section id="container">
+    
+        <form>
+           
+                <div class="topo">
+                    <h2 class="titulo">Solicitar uma senha</h2>
+                    <small>Preencha os dados para escolher o seu atendimento.</small>
+                    
+                </div>
+                
+                <div id="dadosPessoas">
+                    <svg id="svg1" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 16 16">
+	                    <path d="M0 0h16v16H0z" fill="none" />
+	                    <g fill="currentColor">
+	                	<path d="M11 6a3 3 0 1 1-6 0a3 3 0 0 1 6 0" />
+		                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1" />
+	                    </g>
+                    </svg>
+
+                    <p class="dadosPessoas">Dados pessoais</p>
+                </div>
+        <div class="campo">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" placeholder="Introduza o seu nome completo">
+        </div>
+        <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" placeholder="Ex.: 86 xxx xxx x">
+        </div>
+        <hr> <!--
+-->          <div id="localizacao">
+                    <svg id="svg2" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 1200 1200">
+	                    <path d="M0 0h1200v1200H0z" fill="none" />
+	                    <path fill="currentColor" d="M600 0C268.629 0 0 268.629 0 600s268.629 600 600 600s600-268.629 600-600S931.371 0 600 0m0 203.247c165.185 0 299.121 133.937 299.121 299.121c0 50.037-13.711 116.091-41.896 153.441L600 996.753L342.773 655.811c-31.029-41.123-41.895-98.199-41.895-153.441c.001-165.186 133.937-299.123 299.122-299.123m0 173.291c-69.503 0-125.83 56.327-125.83 125.83s56.327 125.83 125.83 125.83s125.83-56.327 125.83-125.83s-56.327-125.83-125.83-125.83" />
+                    </svg>
+                    
+                    <p class="localizacao">Localização</p>
+                </div>
+        <div class="campo">
+            <label for="provincia">Província</label>
+            <select id="provincia">
+                <option>Escolher...</option>
+                <option>Cabo Delgado</option>
+                <option>Nampula</option>
+                <option>Niassa</option>
+            </select>
+        </div>
+    
+        <div class="campo">
+            <label for="distrito">Distrito</label>
+            <select id="distrito">
+                <option value="">Escolher...</option>
+                <option value="pemba">Pemba</option>
+                <option value="pemba">Chiure</option>
+            </select>
+        </div>
+    
+        <div class="campo">
+            <label for="bairro">Bairro</label>
+            <select id="bairro">
+                <option>Escolher...</option>
+                <option value="natite">Natite</option>
+                <option value="chuiba">Chuiba</option>
+                <option value="paquite">Paquite Quete</option>
+                <option value="n'gonane">N'gonane</option>
+            </select>
+        </div>
+        <hr>
+        <div id="saude">
+                    <svg id="svg3" xmlns="http://www.w3.org/2000/svg" width="2.33em" height="2.33em" viewBox="0 0 640 640">
+	<path d="M0 0h640v640H0z" fill="none" />
+	<path fill="currentColor" d="M320 576c141.4 0 256-114.6 256-256S461.4 64 320 64S64 178.6 64 320s114.6 256 256 256m96-344v176c0 13.3-10.7 24-24 24s-24-10.7-24-24v-64h-96v64c0 13.3-10.7 24-24 24s-24-10.7-24-24V232c0-13.3 10.7-24 24-24s24 10.7 24 24v64h96v-64c0-13.3 10.7-24 24-24s24 10.7 24 24" />
+</svg>
+
+                    
+                    <p class="saude">Dados do atendimento</p>
+                </div>
+        <div class="campo">
+            <label for="hospital">Escolher Hospital</label>
+            <select id="hospital">
+                <option>Escolher...</option>
+                <option value="c-s-natite">Centro de saúde de Natite</option>
+                
+            </select>
+        </div>
+    
+        <div class="campo">
+            <label for="servico">Escolher Serviço</label>
+            <select id="servico">
+                <option>Escolher...</option>
+                <option value="atendimento-geral">Atendimento Geral</option>
+                <option value="pediatria">Pediatria</option>
+                <option value="maternidade">Maternidade</option>
+                <option value="odontologia">Odontologia</option>
+            </select>
+        </div>
+    
+     
+        <div id="button1">
+           <a id="button" href="p3-solicitar-senha.html">Continuar</a>
+        </div>
+    </form>
+</section>
+    <footer>
+         <a id="duvidas" href="p10_duvidas_e_feedbacks.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="4em" height="4em" viewBox="0 0 1024 1024">
+	                <path d="M0 0h1024v1024H0z" fill="none" />
+	                <path fill="currentColor" d="M512 64C264.6 64 64 264.6 64 512s200.6 448 448 448s448-200.6 448-448S759.4 64 512 64m0 708c-22.1 0-40-17.9-40-40s17.9-40 40-40s40 17.9 40 40s-17.9 40-40 40m62.9-219.5a48.3 48.3 0 0 0-30.9 44.8V620c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8v-21.5c0-23.1 6.7-45.9 19.9-64.9c12.9-18.6 30.9-32.8 52.1-40.9c34-13.1 56-41.6 56-72.7c0-44.1-43.1-80-96-80s-96 35.9-96 80v7.6c0 4.4-3.6 8-8 8h-48c-4.4 0-8-3.6-8-8V420c0-39.3 17.2-76 48.4-103.3C430.4 290.4 470 276 512 276s81.6 14.5 111.6 40.7C654.8 344 672 380.7 672 420c0 57.8-38.1 109.8-97.1 132.5" />
+                </svg>
+    </footer>
+    <script src="C:\Users\AJCRP4_6\Desktop\SmartFilas\MstariPemba-js\p2_solicitar-senha.js"></script>
+    </body>
+</html>
